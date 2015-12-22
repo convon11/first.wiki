@@ -1,0 +1,1 @@
+right now, all I’ve got is several different lines of code that, at least for now, have nothing to do with each other. right now the true purpose is as a storage device for code that I want to remember, or so I don’t forget what a for loop is.
